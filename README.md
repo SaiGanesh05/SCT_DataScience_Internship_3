@@ -1,0 +1,2 @@
+# SCT_DataScience_Internship_3
+Task3_HR_Attrition_Dashboard.pbix dashboard_screenshot.png README.md
